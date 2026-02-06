@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="appHeader">
+        <div id="chapterBadge" aria-hidden="true" style="display: none;"></div>
+        <div id="progressBar">
+            <div id="progressFill"></div>
+        </div>
+    </header>
+
+    <!-- Home Screen -->
+    <section id="startScreen" class="screen active">
+        <div class="container">
+            <h2>Welcome to the Science Quiz!</h2>
+            <p>Select a chapter to begin. Difficulty can be chosen on the chapter page.</p>
+
+            <div class="chapter-grid">
+                <div class="chapter-card" onclick="showChapter(1)">
+                    <div class="card-symbol">⚗️</div>
+                    <h3>Chapter 1</h3>
+                    <p>Chemical Reactions and Equations</p>
+                </div>
+
+                <div class="chapter-card" onclick="showChapter(2)">
+                    <div class="card-symbol">🧪</div>
+                    <h3>Chapter 2</h3>
+                    <p>Acids, Bases and Salts</p>
+                </div>
+
+                <div class="chapter-card" onclick="showChapter(3)">
+                    <div class="card-symbol">🫀</div>
+                    <h3>Chapter 3</h3>
+                    <p>Life Processes</p>
+                </div>
+
+                <div class="chapter-card" onclick="showChapter(4)">
+                    <div class="card-symbol">🧠</div>
+                    <h3>Chapter 4</h3>
+                    <p>Control and Coordination</p>
+                </div>
+
+                <div class="chapter-card" onclick="showChapter(5)">
+                    <div class="card-symbol">⚡</div>
+                    <h3>Chapter 5</h3>
+                    <p>Electricity</p>
+                </div>
+
+                <div class="chapter-card" onclick="showChapter(6)">
+                    <div class="card-symbol">🧲</div>
+                    <h3>Chapter 6</h3>
+                    <p>Magnetic Effects of Electric Current</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================
+         CHAPTER 1
+    ========================== -->
+    <section id="chapter1" class="section">
+        <div class="slide active">
+            <div class="chapter-intro">
+                <h2 class="centered-title">Chapter 1: Chemical Reactions and Equations ⚗️</h2>
+                <p>Ready to test your knowledge? Choose your difficulty and start!</p>
+
+                <label for="levelSelect1">Difficulty:</label>
+                <select id="levelSelect1">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+
+                <button class="btn start-btn" onclick="nextSlide(1)">Start Quiz 🚀</button>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h2>Quiz Time!</h2>
+            <div id="quizArea1"></div>
+        </div>
+
+        <div class="slide">
+            <div class="result-card">
+                <div class="certificate">
+                    <div class="certificate-header">
+                        <div class="seal">🏆</div>
+                        <h2>Certificate of Achievement</h2>
+                        <p>Science Quiz Completion</p>
+                        <p>Chapter 1 Completed on: <span id="currentDate1"></span></p>
+                    </div>
+
+                    <div class="summary-table">
+                        <table>
+                            <tr><th>Score</th><td id="result1">0/10</td></tr>
+                        </table>
+                    </div>
+
+                    <div class="feedback-message" id="feedback1">Great effort!</div>
+
+                    <div class="buttons">
+                        <button class="btn answers-page-btn" onclick="showAnswersPage(1)">View Answers 📖</button>
+                        <button class="btn try-again-btn" onclick="restartQuiz(1)">Try Again 🔄</button>
+                        <button class="btn home-btn" onclick="showHome()">Home 🏠</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================
+         CHAPTER 2
+    ========================== -->
+    <section id="chapter2" class="section">
+        <div class="slide active">
+            <div class="chapter-intro">
+                <h2 class="centered-title">Chapter 2: Acids, Bases and Salts 🧪</h2>
+
+                <label for="levelSelect2">Difficulty:</label>
+                <select id="levelSelect2">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+
+                <button class="btn start-btn" onclick="nextSlide(2)">Start Quiz 🚀</button>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h2>Quiz Time!</h2>
+            <div id="quizArea2"></div>
+        </div>
+
+        <div class="slide">
+            <div class="result-card">
+                <div class="certificate">
+                    <div class="certificate-header">
+                        <div class="seal">🏆</div>
+                        <h2>Certificate of Achievement</h2>
+                        <p>Chapter 2 Completed on: <span id="currentDate2"></span></p>
+                    </div>
+
+                    <div class="summary-table">
+                        <table>
+                            <tr><th>Score</th><td id="result2">0/10</td></tr>
+                        </table>
+                    </div>
+
+                    <div class="feedback-message" id="feedback2">Great effort!</div>
+
+                    <div class="buttons">
+                        <button class="btn answers-page-btn" onclick="showAnswersPage(2)">View Answers 📖</button>
+                        <button class="btn try-again-btn" onclick="restartQuiz(2)">Try Again 🔄</button>
+                        <button class="btn home-btn" onclick="showHome()">Home 🏠</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================
+         CHAPTER 3
+    ========================== -->
+    <section id="chapter3" class="section">
+        <div class="slide active">
+            <div class="chapter-intro">
+                <h2 class="centered-title">Chapter 3: Life Processes 🫀</h2>
+
+                <label for="levelSelect3">Difficulty:</label>
+                <select id="levelSelect3">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+
+                <button class="btn start-btn" onclick="nextSlide(3)">Start Quiz 🚀</button>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h2>Quiz Time!</h2>
+            <div id="quizArea3"></div>
+        </div>
+
+        <div class="slide">
+            <div class="result-card">
+                <div class="certificate">
+                    <div class="certificate-header">
+                        <div class="seal">🏆</div>
+                        <h2>Certificate of Achievement</h2>
+                        <p>Chapter 3 Completed on: <span id="currentDate3"></span></p>
+                    </div>
+
+                    <div class="summary-table">
+                        <table>
+                            <tr><th>Score</th><td id="result3">0/10</td></tr>
+                        </table>
+                    </div>
+
+                    <div class="feedback-message" id="feedback3">Great effort!</div>
+
+                    <div class="buttons">
+                        <button class="btn answers-page-btn" onclick="showAnswersPage(3)">View Answers 📖</button>
+                        <button class="btn try-again-btn" onclick="restartQuiz(3)">Try Again 🔄</button>
+                        <button class="btn home-btn" onclick="showHome()">Home 🏠</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================
+         CHAPTER 4
+    ========================== -->
+    <section id="chapter4" class="section">
+        <div class="slide active">
+            <div class="chapter-intro">
+                <h2 class="centered-title">Chapter 4: Control and Coordination 🧠</h2>
+
+                <label for="levelSelect4">Difficulty:</label>
+                <select id="levelSelect4">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+
+                <button class="btn start-btn" onclick="nextSlide(4)">Start Quiz 🚀</button>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h2>Quiz Time!</h2>
+            <div id="quizArea4"></div>
+        </div>
+
+        <div class="slide">
+            <div class="result-card">
+                <div class="certificate">
+                    <div class="certificate-header">
+                        <div class="seal">🏆</div>
+                        <h2>Certificate of Achievement</h2>
+                        <p>Chapter 4 Completed on: <span id="currentDate4"></span></p>
+                    </div>
+
+                    <div class="summary-table">
+                        <table>
+                            <tr><th>Score</th><td id="result4">0/10</td></tr>
+                        </table>
+                    </div>
+
+                    <div class="feedback-message" id="feedback4">Great effort!</div>
+
+                    <div class="buttons">
+                        <button class="btn answers-page-btn" onclick="showAnswersPage(4)">View Answers 📖</button>
+                        <button class="btn try-again-btn" onclick="restartQuiz(4)">Try Again 🔄</button>
+                        <button class="btn home-btn" onclick="showHome()">Home 🏠</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================
+         CHAPTER 5
+    ========================== -->
+    <section id="chapter5" class="section">
+        <div class="slide active">
+            <div class="chapter-intro">
+                <h2 class="centered-title">Chapter 5: Electricity ⚡</h2>
+
+                <label for="levelSelect5">Difficulty:</label>
+                <select id="levelSelect5">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+
+                <button class="btn start-btn" onclick="nextSlide(5)">Start Quiz 🚀</button>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h2>Quiz Time!</h2>
+            <div id="quizArea5"></div>
+        </div>
+
+        <div class="slide">
+            <div class="result-card">
+                <div class="certificate">
+                    <div class="certificate-header">
+                        <div class="seal">🏆</div>
+                        <h2>Certificate of Achievement</h2>
+                        <p>Chapter 5 Completed on: <span id="currentDate5"></span></p>
+                    </div>
+
+                    <div class="summary-table">
+                        <table>
+                            <tr><th>Score</th><td id="result5">0/10</td></tr>
+                        </table>
+                    </div>
+
+                    <div class="feedback-message" id="feedback5">Great effort!</div>
+
+                    <div class="buttons">
+                        <button class="btn answers-page-btn" onclick="showAnswersPage(5)">View Answers 📖</button>
+                        <button class="btn try-again-btn" onclick="restartQuiz(5)">Try Again 🔄</button>
+                        <button class="btn home-btn" onclick="showHome()">Home 🏠</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================
+         CHAPTER 6
+    ========================== -->
+    <section id="chapter6" class="section">
+        <div class="slide active">
+            <div class="chapter-intro">
+                <h2 class="centered-title">Chapter 6: Magnetic Effects of Electric Current 🧲</h2>
+
+                <label for="levelSelect6">Difficulty:</label>
+                <select id="levelSelect6">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+
+                <button class="btn start-btn" onclick="nextSlide(6)">Start Quiz 🚀</button>
+            </div>
+        </div>
+
+        <div class="slide">
+            <h2>Quiz Time!</h2>
+            <div id="quizArea6"></div>
+        </div>
+
+        <div class="slide">
+            <div class="result-card">
+                <div class="certificate">
+                    <div class="certificate-header">
+                        <div class="seal">🏆</div>
+                        <h2>Certificate of Achievement</h2>
+                        <p>Chapter 6 Completed on: <span id="currentDate6"></span></p>
+                    </div>
+
+                    <div class="summary-table">
+                        <table>
+                            <tr><th>Score</th><td id="result6">0/10</td></tr>
+                        </table>
+                    </div>
+
+                    <div class="feedback-message" id="feedback6">Great effort!</div>
+
+                    <div class="buttons">
+                        <button class="btn answers-page-btn" onclick="showAnswersPage(6)">View Answers 📖</button>
+                        <button class="btn try-again-btn" onclick="restartQuiz(6)">Try Again 🔄</button>
+                        <button class="btn home-btn" onclick="showHome()">Home 🏠</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Answers Page -->
+    <section id="answersPage" class="screen">
+        <div class="container">
+            <h2>Answers Review</h2>
+            <div id="answersContent"></div>
+            <button class="btn back-btn" onclick="backToResult()">⬅ Back to Result</button>
+
+        </div>
+    </section>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+
+</body>
+</html>
