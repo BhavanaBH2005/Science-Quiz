@@ -673,9 +673,12 @@ function calculateScore(chapter) {
 
     let feedbackDiv = document.getElementById("feedback" + chapter);
     let message = "";
-    if (score >= 8) message = "Excellent! 🏆 You're a pro!";
-    else if (score >= 5) message = "Good job! 👍 Keep practicing!";
-    else message = "Nice try! 💪 Review and try again!";
+    if (score =10) message = "Excellent! 🏆 You're a pro!";
+    else if (score >=8) message = "Good job! 👍 Keep practicing!";
+    else if (score >= 6) message = " nice try! 👍 Lets start again!";
+    else if (score = 5) message = "Not bad! 👍 Keep practicing!";
+    else if (score >= 2) message = "hurry up  your  good in this ☺️.. one more try ";
+    else message = "! 💪 Review and try again!";
     if (feedbackDiv) feedbackDiv.textContent = message;
 
     let progressPath = document.getElementById("progressPath" + chapter);
